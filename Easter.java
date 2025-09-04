@@ -5,4 +5,3 @@ public class Easter {
         // code goes here
     }
 }
-int a = 8;
