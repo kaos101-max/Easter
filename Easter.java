@@ -32,5 +32,10 @@ public class Easter {
         System.out.println("m= "+m);
         System.out.println("n= "+n);
         System.out.println("p= "+p);
+        int month = n;
+        int day = p + 1;
+        System.out.println("Easter in 2003 falls on "+month+"/"+
+        day);
+        
     }
 }
